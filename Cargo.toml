@@ -1,0 +1,26 @@
+[package]
+name = "comb-tui"
+version = "0.1.1"
+edition = "2021"
+license = "MIT"
+authors = ["gotlib"]
+description = "A tiny native terminal-UI engine — surfaces, layers, widgets."
+repository = "https://github.com/xn0tdev/comb"
+homepage = "https://github.com/xn0tdev/comb"
+documentation = "https://docs.rs/comb-tui"
+readme = "README.md"
+keywords = ["tui", "terminal", "ui", "ansi"]
+categories = ["command-line-interface", "gui"]
+exclude = [".git"]
+
+[lib]
+name = "comb"
+path = "src/lib.rs"
+
+[dependencies]
+libc = "0.2"
+unicode-width = "0.2"
+
+[[example]]
+name = "demo"
+path = "examples/demo.rs"
