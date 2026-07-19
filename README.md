@@ -1,6 +1,9 @@
 # comb
 
-Tiny native terminal UI engine for Rust. No ratatui, no crossterm — termios + ANSI, a diffed cell grid, composited surfaces, and a small widget set.
+Tiny native terminal UI engine for Rust. No ratatui, no crossterm — a diffed cell grid, composited surfaces, and a small widget set.
+
+- **Linux / macOS:** termios + ANSI  
+- **Windows 10+:** Console VT + ANSI (Windows Terminal recommended)
 
 ```toml
 comb-tui = "0.1"
